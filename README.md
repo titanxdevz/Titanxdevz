@@ -26,12 +26,12 @@ I build and operate backend systems and the infrastructure they run on: hosting 
 <table>
   <tr>
     <td width="220" valign="top">
-      <h3><a href="https://vexanode.cloud">VexaNode</a></h3>
+      <h3><a href="https://cratehost.in">CrateHost</a></h3>
       <code>cloud infrastructure</code>
     </td>
     <td valign="top">
-      Cloud infrastructure for bot hosting, game servers, VPS and Lavalink.<br>
-      <a href="https://vexanode.cloud">vexanode.cloud</a>
+      India-first cloud infrastructure for Minecraft, VPS, Discord bots, and Lavalink v4.<br>
+      <a href="https://cratehost.in">cratehost.in</a> · <a href="https://cratehost.in/tools/minecraft-server-status">MC Status Checker</a> · <a href="https://cratehost.in/lavalink">Lavalink Hosting</a>
     </td>
   </tr>
   <tr>
@@ -83,7 +83,7 @@ platform    Linux · Docker
 ## Currently building
 
 ```text
-▸ VexaNode   hosting for bots, game servers, VPS and Lavalink
+▸ CrateHost  hosting for Minecraft, bots, VPS, and Lavalink (cratehost.in)
 ▸ Flixo      Discord music and Lavalink infrastructure
 ▸ Botliy     AI model access with usage-based billing
 ▸ Relay      developer dashboard and API infrastructure
@@ -94,7 +94,7 @@ platform    Linux · Docker
 <div align="center">
 
 <sub>
-<a href="https://vexanode.cloud">VexaNode</a> ·
+<a href="https://cratehost.in">CrateHost</a> ·
 <a href="https://flixo.bot">Flixo</a> ·
 <a href="https://botliy.online">Botliy</a> ·
 <a href="https://relay.vexanode.cloud">Relay</a>
